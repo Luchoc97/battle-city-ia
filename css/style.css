@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    user-select: none;
+}
+
+body {
+    background-color: #111;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#game-container {
+    width: 560px;
+    height: 480px;
+    background-color: #000;
+    border: 4px solid #555;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0,0,0,0.9);
+}
+
+.screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+}
+
+.screen.active {
+    display: flex;
+}
+
+#start-screen h1 {
+    font-size: 3rem;
+    color: #f1c40f;
+    text-shadow: 4px 4px #c0392b;
+    margin-bottom: 10px;
+}
+
+#start-screen p {
+    font-size: 1.1rem;
+    color: #bdc3c7;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.arcade-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: 3px solid #fff;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px #c0392b;
+    transition: transform 0.1s;
+}
+
+.arcade-btn.small {
+    padding: 6px 15px;
+    font-size: 0.9rem;
+    margin-top: 15px;
+}
+
+.arcade-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px #c0392b;
+}
+
+#game-screen {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 32px 16px;
+    background-color: #636363; /* Color clásico fondo marco NES */
+}
+
+#canvas-wrapper {
+    background-color: #000;
+    border: 2px solid #000;
+    width: 416px;
+    height: 416px;
+}
+
+canvas {
+    display: block;
+    background-color: #000;
+}
+
+#sidebar {
+    width: 110px;
+    padding-left: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hud-box {
+    background-color: #000;
+    border: 2px solid #333;
+    padding: 6px;
+    text-align: center;
+}
+
+.hud-box h3 {
+    font-size: 0.75rem;
+    color: #f39c12;
+    margin-bottom: 4px;
+}
+
+.hud-box span, .hud-box div {
+    font-size: 0.9rem;
+    color: #fff;
+    font-weight: bold;
+}
+
+#win-screen h2, #gameover-screen h2, #pause-screen h2 {
+    font-size: 2.2rem;
+    color: #e74c3c;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px #000;
+}

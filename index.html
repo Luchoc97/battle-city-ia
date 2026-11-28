@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battle City - NES Edition</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Pantalla de Inicio -->
+        <div id="start-screen" class="screen active">
+            <h1>BATTLE CITY</h1>
+            <p>ESTILO NINTENDO NES</p>
+            <button id="start-btn" class="arcade-btn">START GAME</button>
+        </div>
+
+        <!-- Pantalla Principal de Juego -->
+        <div id="game-screen" class="screen">
+            <div id="canvas-wrapper">
+                <canvas id="gameCanvas" width="416" height="416"></canvas>
+            </div>
+            <div id="sidebar">
+                <div class="hud-box">
+                    <h3>HI-SCORE</h3>
+                    <span id="hi-score">20000</span>
+                </div>
+                <div class="hud-box">
+                    <h3>SCORE</h3>
+                    <span id="score">00000</span>
+                </div>
+                <div class="hud-box">
+                    <h3>STAGE</h3>
+                    <span id="stage">1</span>
+                </div>
+                <div class="hud-box">
+                    <h3>LIVES</h3>
+                    <div id="lives-container">❤️ ❤️ ❤️</div>
+                </div>
+                <div class="hud-box">
+                    <h3>ENEMIES</h3>
+                    <div id="enemies-remaining">20</div>
+                </div>
+                <button id="pause-btn" class="arcade-btn small">PAUSA</button>
+            </div>
+        </div>
+
+        <!-- Pantalla de Pausa -->
+        <div id="pause-screen" class="screen">
+            <h2>JUEGO PAUSADO</h2>
+            <button id="resume-btn" class="arcade-btn">CONTINUAR</button>
+        </div>
+
+        <!-- Pantalla de Victoria / Nivel Superado -->
+        <div id="win-screen" class="screen">
+            <h2>¡NIVEL COMPLETADO!</h2>
+            <p id="level-score-summary">Puntuación obtenida</p>
+            <button id="next-level-btn" class="arcade-btn">SIGUIENTE NIVEL</button>
+        </div>
+
+        <!-- Pantalla de Derrota / Game Over -->
+        <div id="gameover-screen" class="screen">
+            <h2>GAME OVER</h2>
+            <p>La base ha sido destruida o has perdido todas tus vidas.</p>
+            <button id="restart-btn" class="arcade-btn">REINTENTAR</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
