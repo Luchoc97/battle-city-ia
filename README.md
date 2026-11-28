@@ -1,6 +1,6 @@
 # Battle city (nes) hecho con IA
 
-![Design preview for the Hotel booking confirmation page coding challenge](./preview.jpg)
+![Design preview for the Hotel booking confirmation page coding challenge](./preview.jpeg)
 
 ## Battle city
 
